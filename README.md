@@ -1,4 +1,10 @@
 # Ansible-web-stack
+
+
+**Live interview demo:** [Open the visual walkthrough](https://rybnd.github.io/Ansible-web-stack/)
+
+> The page shows labeled sample scenario values. It does not connect to live infrastructure or claim measured production results.
+
 Automate provisioning and deployment of a Nginx + Gunicorn + Flask + PostgreSQL web stack using best practices.
 
 ## Features
