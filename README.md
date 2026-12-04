@@ -55,3 +55,8 @@ Automate provisioning and deployment of a Nginx + Gunicorn + Flask + PostgreSQL 
 - Add more roles (monitoring, certbot, etc)
 - Use dynamic inventory for cloud
 - Add Molecule tests
+
+
+## Hosted rollout scenario
+
+The visual walkthrough models a rolling release across three replicas. Use **Inject readiness failure** to see a simulated rollback that keeps the old version serving traffic, then retry the healthy path. The page does not contact hosts or run Ansible; use the playbooks on disposable inventory for real deployment evidence.
